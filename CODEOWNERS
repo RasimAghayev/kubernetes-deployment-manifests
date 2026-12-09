@@ -1,0 +1,24 @@
+# CODEOWNERS
+
+# Global owners
+* @RasimAghayev
+
+# Manifests
+manifests/ @RasimAghayev
+base/ @RasimAghayev
+overlays/ @RasimAghayev
+
+# Helm charts
+helm/ @RasimAghayev
+
+# Documentation
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
